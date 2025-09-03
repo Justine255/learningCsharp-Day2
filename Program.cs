@@ -5,116 +5,17 @@ namespace MyFirstProgram
   {
     static void Main(string[] args)
     {
+      string[] username = { "Justininiw00", "AdiSanti", "Saichii", "Shishui", "Tino" };
+      string[] email = { "sedillo@gmail.com", "AdiSanti@gmail.com", "Saichii@gmail.com", "Shishui@gmail.com", "Tino@gmail.com" };
+      string[] password = { "11100", "naffy", "seb", "pauline", "king" };
 
-      string greet = "Correct! Well done,";
+      Console.Write("Enter index: ");
+      int index = Convert.ToInt32(Console.ReadLine());
 
-      Console.Write("Enter your name: ");
-      string name = Convert.ToString(Console.ReadLine());
+      Console.WriteLine($"User {index} username is :{username[index]} ");
+      Console.WriteLine($"User {index} email is    :{email[index]} ");
+      Console.WriteLine($"User {index} password is :{password[index]} ");
 
-      Console.Write("Enter the first number: ");
-      float firstNum = Convert.ToSingle(Console.ReadLine());
-
-      Console.Write("Enter the second number: ");
-      float secondNum = Convert.ToSingle(Console.ReadLine());
-
-      Console.WriteLine("");
-      Console.WriteLine("---------------------------------");
-      Console.WriteLine("");
-
-      float sum = firstNum + secondNum;
-      float diff = firstNum - secondNum;
-      float product = firstNum * secondNum;
-      float quotient = firstNum / secondNum;
-      float remainder = firstNum % secondNum;
-
-      Console.WriteLine("---------------------------------");
-
-      Console.WriteLine($"The sum is {sum}");
-      Console.WriteLine($"The difference is {diff}");
-      Console.WriteLine($"The product is {product}");
-      Console.WriteLine($"The quotient is {quotient}");
-      Console.WriteLine($"The remainder is {remainder}");
-
-      Console.WriteLine("---------------------------------");
-
-      Console.WriteLine("Choose Operation: A / S / M / D / R");
-
-      char ope = Convert.ToChar(Console.ReadLine());
-
-      if (ope == 'A')
-      {
-        Console.WriteLine($"Quick Question: What is {firstNum} + {secondNum} ?");
-        float ans = Convert.ToSingle(Console.ReadLine());
-        if (ans == sum)
-        {
-          Console.WriteLine($"Your answer: {ans}");
-          Console.WriteLine($"{greet}{name}!");
-        }
-        else
-        {
-          Console.WriteLine("You're wrong but nice try!");
-        }
-      }
-      else if (ope == 'S')
-      {
-        Console.WriteLine($"Quick Question: What is {firstNum} - {secondNum}?");
-        float ans = Convert.ToSingle(Console.ReadLine());
-        if (ans == diff)
-        {
-          Console.WriteLine($"Your answer: {ans}");
-          Console.WriteLine($"{greet}{name}!");
-        }
-        else
-        {
-          Console.WriteLine("You're wrong but nice try!");
-        }
-      }
-      else if (ope == 'M')
-      {
-        Console.WriteLine($"Quick Question: What is {firstNum} * {secondNum}?");
-        float ans = Convert.ToSingle(Console.ReadLine());
-        if (ans == product)
-        {
-          Console.WriteLine($"Your answer: {ans}");
-          Console.WriteLine($"{greet}{name}!");
-        }
-        else
-        {
-          Console.WriteLine("You're wrong but nice try!");
-        }
-      }
-      else if (ope == 'D')
-      {
-        Console.WriteLine($"Quick Question: What is {firstNum} / {secondNum}?");
-        float ans = Convert.ToSingle(Console.ReadLine());
-        if (ans == quotient)
-        {
-          Console.WriteLine($"Your answer: {ans}");
-          Console.WriteLine($"{greet} + {name}!");
-        }
-        else
-        {
-          Console.WriteLine("You're wrong but nice try!");
-        }
-      }
-      else if (ope == 'R')
-      {
-        Console.WriteLine($"Quick Question: What is {firstNum} % {secondNum}?");
-        float ans = Convert.ToSingle(Console.ReadLine());
-        if (ans == remainder)
-        {
-          Console.WriteLine($"Your answer: {ans}");
-          Console.WriteLine($"{greet}{name}!");
-        }
-        else
-        {
-          Console.WriteLine("You're wrong but nice try!");
-        }
-      }
-      else
-      {
-        Console.WriteLine("Invalid Operation");
-      }
     }
   }
 }

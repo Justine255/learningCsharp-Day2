@@ -12,3 +12,4 @@ D:\c# Roadmap\obj\Debug\net9.0\refint\c# Roadmap.dll
 D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.pdb
 D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.genruntimeconfig.cache
 D:\c# Roadmap\obj\Debug\net9.0\ref\c# Roadmap.dll
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.sourcelink.json
