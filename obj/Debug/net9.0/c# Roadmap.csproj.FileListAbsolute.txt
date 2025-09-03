@@ -1,0 +1,14 @@
+D:\c# Roadmap\bin\Debug\net9.0\c# Roadmap.exe
+D:\c# Roadmap\bin\Debug\net9.0\c# Roadmap.deps.json
+D:\c# Roadmap\bin\Debug\net9.0\c# Roadmap.runtimeconfig.json
+D:\c# Roadmap\bin\Debug\net9.0\c# Roadmap.dll
+D:\c# Roadmap\bin\Debug\net9.0\c# Roadmap.pdb
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.GeneratedMSBuildEditorConfig.editorconfig
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.AssemblyInfoInputs.cache
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.AssemblyInfo.cs
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.csproj.CoreCompileInputs.cache
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.dll
+D:\c# Roadmap\obj\Debug\net9.0\refint\c# Roadmap.dll
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.pdb
+D:\c# Roadmap\obj\Debug\net9.0\c# Roadmap.genruntimeconfig.cache
+D:\c# Roadmap\obj\Debug\net9.0\ref\c# Roadmap.dll
