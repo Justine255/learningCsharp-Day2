@@ -17,6 +17,8 @@ namespace MyFirstProgram
       Console.Write("Enter a year : ");
       int year = Convert.ToInt32(Console.ReadLine());
 
+      string monthWord;
+
       if (day > 31)
       {
         Console.Write("There's no month higher than 31");
@@ -26,44 +28,53 @@ namespace MyFirstProgram
         switch (month)
         {
           case 1:
-            Console.Write("January " + day + ", " + year);
+            monthWord = "January";
             break;
           case 2:
-            Console.Write("February " + day + ", " + year);
+            monthWord = "February";
             break;
           case 3:
-            Console.Write("March " + day + ", " + year);
+            monthWord = "March";
             break;
           case 4:
-            Console.Write("April " + day + ", " + year);
+            monthWord = "April";
             break;
           case 5:
-            Console.Write("May " + day + ", " + year);
+            monthWord = "May";
             break;
           case 6:
-            Console.Write("June " + day + ", " + year);
+            monthWord = "June";
             break;
           case 7:
-            Console.Write("July " + day + ", " + year);
+            monthWord = "July";
             break;
           case 8:
-            Console.Write("August " + day + ", " + year);
+            monthWord = "August";
             break;
           case 9:
-            Console.Write("September " + day + ", " + year);
+            monthWord = "September";
             break;
           case 10:
-            Console.Write("October " + day + ", " + year);
+            monthWord = "October";
             break;
           case 11:
-            Console.Write("November " + day + ", " + year);
+            monthWord = "November";
             break;
           case 12:
-            Console.Write("December " + day + ", " + year);
+            monthWord = "December";
             break;
           default:
+            monthWord = "";
             Console.Write("Month higher than 12 is invalid");
             break;
+        }
+        if (monthWord != "")
+        {
+          Console.WriteLine(monthWord + " " + day + ", " + year);
+        }
+        if (month == 2 && day > 28)
+        {
+          Console.WriteLine("February can't be higher at 28 unless it's leap year.");
         }
       }
 
