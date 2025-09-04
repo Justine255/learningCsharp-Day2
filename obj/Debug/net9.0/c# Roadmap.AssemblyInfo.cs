@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("c# Roadmap")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce8b7cbf1dceb392f8d317ce6fbe51a00bf7378a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ed5ded3c56e3f281dc9d20979da9ac8194d7be4")]
 [assembly: System.Reflection.AssemblyProductAttribute("c# Roadmap")]
 [assembly: System.Reflection.AssemblyTitleAttribute("c# Roadmap")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
